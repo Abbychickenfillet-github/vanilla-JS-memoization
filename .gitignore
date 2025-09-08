@@ -1,0 +1,3 @@
+node_modules
+
+# 編譯後的輸出目錄會放在/build，當我使用建構工具（如 Webpack、Vite、Next.js 等）時原始碼會被編譯、打包、優化後放到build或dist目錄。這些檔案是自動生成的不需要版本控制
